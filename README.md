@@ -34,18 +34,30 @@ npm run dev
 ```
 
 ## 6.Project Structure
-```bash
+```
 src/
-|-- Components/
-|   |-- Forecast/
-|   |-- ForecastDays/
-|   |-- Home/
-|   |-- InteractiveWeatherMap/
-|-- assets/
-|-- App.css
-|-- App.jsx
-|-- index.css
-|-- main.jsx
-
+│   App.css
+│   App.jsx
+│   index.css
+│   main.jsx
+│   setupTests.js
+│   
+├───assets/
+│       
+└───Components
+    ├───Forecast
+    │       Forecast.jsx
+    │       Forecast.module.css
+    │       
+    ├───ForecastDays
+    │       ForecastDays.jsx
+    │       ForecastDays.module.css
+    │       
+    ├───Home
+    │       Home.jsx
+    │       Home.module.css
+    │
+    └───InteractiveWeatherMap
+            InteractiveWeatherMap.jsx
 ```
 
