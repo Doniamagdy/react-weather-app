@@ -1,7 +1,7 @@
 # React Weather App
 
 ## 1.Description
-- A weather app created by react and vite.
+- A responsive weather application built using React and Vite. It allows users to search for any city and view detailed weather forecasts.
 
 ## 2.Live Demo
 [Live demo link](https://react-weather-app-gamma-plum.vercel.app/)
@@ -9,26 +9,43 @@
 ## 3.Technologies
 - React
 - Vite
-- tailwindcss/vite
-- axios
-- bootstrap
-- framer-motion
-- react-dom
-- react-slick
-- react-spinners
-- slick-carousel
-- tailwindcss
-- Restful Api
+- Tailwind CSS
+- Bootstrap
+- Axios
+- Framer Motion
+- React Slick
+- React Spinners
+- Slick Carousel
+- RESTful API
 
 ## 4. Features
-- Fetch 3 days weather
-- Search by city
-- Featch wather 24 h
-- Display weather by selected loaction on the map
+- Fetch weather data for 3 days
+- Display 24-hour weather forecast
+- Search weather by city name
+- Show weather based on selected location on the map
 
 ## 5.How to run?
-get clone
+
+```bash
+git clone https://github.com/Doniamagdy/react-weather-app.git
+cd react-weather-app
 npm install
 npm run dev
+```
 
 ## 6.Project Structure
+```bash
+src/
+|-- Components/
+|   |-- Forecast/
+|   |-- ForecastDays/
+|   |-- Home/
+|   |-- InteractiveWeatherMap/
+|-- assets/
+|-- App.css
+|-- App.jsx
+|-- index.css
+|-- main.jsx
+
+```
+
